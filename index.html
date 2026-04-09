@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Agent Trends Learning Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">AI Trends Hub</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#topics" class="nav-link" data-section="topics">Topics</a></li>
+                <li><a href="#resources" class="nav-link" data-section="resources">Resources</a></li>
+                <li><a href="#glossary" class="nav-link" data-section="glossary">Glossary</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Master AI & Agent Trends</h1>
+            <p class="hero-subtitle">Comprehensive guide to understanding modern artificial intelligence, autonomous agents, and emerging technologies</p>
+            <div class="hero-actions">
+                <a href="#topics" class="btn btn-primary">Explore Topics</a>
+                <a href="#resources" class="btn btn-secondary">Learning Resources</a>
+            </div>
+        </div>
+        <div class="hero-visualization">
+            <div class="floating-card card-1">LLMs</div>
+            <div class="floating-card card-2">Agents</div>
+            <div class="floating-card card-3">RAG</div>
+            <div class="floating-card card-4">Tools</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Topics Section -->
+        <section id="topics" class="topics-section">
+            <div class="container">
+                <h2 class="section-title">Core Topics</h2>
+                <p class="section-subtitle">Master these fundamental concepts to understand current AI trends</p>
+                
+                <div class="categories">
+                    <button class="category-btn active" data-category="all">All Topics</button>
+                    <button class="category-btn" data-category="llm">LLMs</button>
+                    <button class="category-btn" data-category="agents">Agents</button>
+                    <button class="category-btn" data-category="retrieval">Retrieval & Memory</button>
+                    <button class="category-btn" data-category="training">Training & Adaptation</button>
+                    <button class="category-btn" data-category="evaluation">Evaluation & Safety</button>
+                    <button class="category-btn" data-category="infrastructure">Infrastructure</button>
+                    <button class="category-btn" data-category="applications">Applications</button>
+                </div>
+
+                <div class="topics-grid" id="topicsGrid">
+                    <!-- Topics will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="resources-section">
+            <div class="container">
+                <h2 class="section-title">Learning Resources</h2>
+                <p class="section-subtitle">Curated collections of courses, papers, tools, and communities</p>
+
+                <div class="resources-grid" id="resourcesGrid">
+                    <!-- Resources will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Glossary Section -->
+        <section id="glossary" class="glossary-section">
+            <div class="container">
+                <h2 class="section-title">AI Glossary</h2>
+                <p class="section-subtitle">Quick definitions of essential AI and agent terminology</p>
+
+                <div class="glossary-search">
+                    <input type="text" id="glossarySearch" placeholder="Search terms...">
+                    <span class="search-icon">🔍</span>
+                </div>
+
+                <div class="glossary-list" id="glossaryList">
+                    <!-- Glossary terms will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Path Section -->
+        <section class="learning-path-section">
+            <div class="container">
+                <h2 class="section-title">Recommended Learning Path</h2>
+                <p class="section-subtitle">Progressive roadmap for mastering AI and agents</p>
+                
+                <div class="learning-path">
+                    <div class="path-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Foundations</h3>
+                            <p>Start with LLMs, basic concepts, and how transformers work</p>
+                            <ul class="topics-list">
+                                <li>Model scaling</li>
+                                <li>In-context learning</li>
+                                <li>Prompt engineering</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="path-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Advanced Concepts</h3>
+                            <p>Dive into agents, tool use, and autonomous workflows</p>
+                            <ul class="topics-list">
+                                <li>Agent architecture</li>
+                                <li>Function calling</li>
+                                <li>Reasoning chains</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="path-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Practical Skills</h3>
+                            <p>Learn RAG, memory systems, and deployment strategies</p>
+                            <ul class="topics-list">
+                                <li>RAG implementation</li>
+                                <li>Vector databases</li>
+                                <li>Model serving</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="path-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Mastery</h3>
+                            <p>Build multi-agent systems, evaluate performance, ensure safety</p>
+                            <ul class="topics-list">
+                                <li>Multi-agent systems</li>
+                                <li>Evaluation metrics</li>
+                                <li>Alignment & safety</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About This Hub</h4>
+                    <p>A comprehensive learning platform for understanding AI and agent trends in 2024-2025.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#topics">Topics</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#glossary">Glossary</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Updated</h4>
+                    <p>Follow major AI conferences and research publications for latest developments.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Trends Learning Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for topic details -->
+    <div id="topicModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="modalBody">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
